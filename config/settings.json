@@ -1,0 +1,54 @@
+{
+    "projects": {
+        "2FE03CD7-559E-6C7A-63C2-6C0363E3798D": {
+                  "config-debug": {
+        "additionalDependencies": [ "sfml-graphics-d.lib", "sfml-window-d.lib", "sfml-audio-d.lib", "sfml-system-d.lib", "opengl32.lib", "glu32.lib", "gdi32.lib", "winmm.lib", "dwmapi.lib", "freetype.lib" ],
+        "additionalIncludeDirectories": [ "$(SolutionDir)..\\lib\\SFML\\include", "$(SolutionDir)..\\include"],
+        "additionalLibraryDirectories": [ "$(SolutionDir)..\\lib\\SFML\\lib" ],
+        "preprocessorDefinitions": []
+      },
+      "config-release": {
+        "additionalDependencies": [ "sfml-graphics-d.lib", "sfml-window-d.lib", "sfml-audio-d.lib", "sfml-system-d.lib", "opengl32.lib", "glu32.lib", "gdi32.lib", "winmm.lib", "dwmapi.lib", "freetype.lib" ],
+        "additionalIncludeDirectories": [ "$(SolutionDir)..\\lib\\SFML\\include" ],
+        "additionalLibraryDirectories": [ "$(SolutionDir)..\\lib\\SFML\\lib" ],
+        "preprocessorDefinitions": []
+      },
+            "dependencies": [],
+            "dependents": [],
+            "name": "LightEngine",
+            "property-lib": true,
+            "property-pch": false,
+            "property-vcpkg": false,
+            "property-window": false
+        },
+        "57F018D4-5B1E-4D91-31AE-5CA378D12454": {
+                    "config-debug": {
+            "additionalDependencies": [ "sfml-graphics-d.lib", "sfml-window-d.lib", "sfml-audio-d.lib", "sfml-system-d.lib", "opengl32.lib", "glu32.lib", "gdi32.lib", "winmm.lib", "dwmapi.lib", "freetype.lib" ],
+           "additionalIncludeDirectories": [ "$(SolutionDir)..\\lib\\SFML\\include", "$(SolutionDir)..\\include" ],
+           "additionalLibraryDirectories": [ "$(SolutionDir)..\\lib\\SFML\\lib" ],
+           "preprocessorDefinitions": []
+         },
+         "config-release": {
+           "additionalDependencies": [ "sfml-graphics-d.lib", "sfml-window-d.lib", "sfml-audio-d.lib", "sfml-system-d.lib", "opengl32.lib", "glu32.lib", "gdi32.lib", "winmm.lib", "dwmapi.lib", "freetype.lib" ],
+           "additionalIncludeDirectories": [ "$(SolutionDir)..\\lib\\SFML\\include" ],
+           "additionalLibraryDirectories": [ "$(SolutionDir)..\\lib\\SFML\\lib" ],
+           "preprocessorDefinitions": []
+      },
+            "dependencies": ["2FE03CD7-559E-6C7A-63C2-6C0363E3798D"],
+            "dependents": [],
+            "name": "Mini-Studio",
+            "property-lib": false,
+            "property-pch": false,
+            "property-vcpkg": false,
+            "property-window": false
+        }
+    },
+    "projects_name_to_guid": {
+        "LightEngine": "2FE03CD7-559E-6C7A-63C2-6C0363E3798D",
+        "Mini-Studio": "57F018D4-5B1E-4D91-31AE-5CA378D12454"
+    },
+    "solution_guid": "2F0969C4-5802-30A7-0088-77A741756C3E",
+    "solution_name": "Mini-Studio",
+    "startup_project": "",
+    "version": "2.0"
+}

@@ -1,0 +1,7 @@
+{
+    "frame_size" : { "width" : 910, "height" : 512 },
+    "structure" : "single",
+    "animation" : {
+        "death" :  { "frame" : 18, "loop" : false, "frameTime" : 0.05 }
+    } 
+}

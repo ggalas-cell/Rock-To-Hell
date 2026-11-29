@@ -1,0 +1,10 @@
+{
+    "frame_size" : { "width" : 300, "height" : 338 },
+    "structure" : "single",
+    "animation" : {
+		"attack" :  { "frame" : 2, "loop" : false, "frameTime" : 0.05 },
+        "death" :  { "frame" : 2, "loop" : false, "frameTime" : 0.05 },
+        "idle" :  { "frame" : 3, "loop" : true, "frameTime" : 0.05 }
+
+    } 
+}

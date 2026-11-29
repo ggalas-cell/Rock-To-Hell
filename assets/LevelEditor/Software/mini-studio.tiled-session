@@ -1,0 +1,104 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "temp.tsx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "Tous les Fichiers (*)",
+    "fileStates": {
+        "C:/Users/lleroy/Desktop/code/lyo-1-all-s2p5-05/assets/LevelEditor/Levels/TestLevel.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 2546.6666666666665,
+                "y": 788
+            }
+        },
+        "D:/Documents/Tiled/Dungeon TileSet.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/GAMEJAMS/2026-02/Spirited-Buddy/Assets/Dungeon TileSet.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/GAMEJAMS/2026-02/Spirited-Buddy/Assets/level2.tmx": {
+            "scale": 1.0885416666666665,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 479.5406698564594,
+                "y": 271.9234449760766
+            }
+        },
+        "D:/GAMEJAMS/2026-02/Spirited-Buddy/Assets/test.tmx": {
+            "scale": 0.5442708333333333,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 959.0813397129187,
+                "y": 543.8468899521532
+            }
+        },
+        "D:/GC cours + code/MINI-STUDIO/lyo-1-all-s2p5-05/assets/LevelEditor/Levels/TestLevel.tmx": {
+            "expandedGroupLayers": [
+                4
+            ],
+            "scale": 2,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 337,
+                "y": 485
+            }
+        },
+        "D:/GC cours + code/MINI-STUDIO/lyo-1-all-s2p5-05/assets/LevelEditor/Levels/temp.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "TestLevel.tmx": {
+            "expandedGroupLayers": [
+                5,
+                4
+            ],
+            "scale": 0.33,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 654.5454545454546,
+                "y": 178.78787878787875
+            }
+        },
+        "temp.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "D:/GC cours + code/MINI-STUDIO/lyo-1-all-s2p5-05/assets/Images",
+    "map.fixedSize": false,
+    "map.lastUsedFormat": "tmx",
+    "map.renderOrder": "3",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+        "temp.tsx"
+    ],
+    "project": "mini-studio.tiled-project",
+    "recentFiles": [
+        "temp.tsx",
+        "D:/GC cours + code/MINI-STUDIO/lyo-1-all-s2p5-05/assets/LevelEditor/Levels/TestLevel.tmx",
+        "C:/Users/lleroy/Desktop/code/lyo-1-all-s2p5-05/assets/LevelEditor/Levels/TestLevel.tmx",
+        "D:/GAMEJAMS/2026-02/Spirited-Buddy/Assets/level2.tmx",
+        "D:/GAMEJAMS/2026-02/Spirited-Buddy/Assets/test.tmx",
+        "TestLevel.tmx",
+        "test.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

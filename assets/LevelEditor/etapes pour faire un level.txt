@@ -1,0 +1,10 @@
+Nouvelle Carte :
+indiquer la taille des tuiles en pixels
+indiquer la taille de la carte en tuiles (soit un taille fixe si on connait la taille du niveau, soit infini)
+
+Nouveau Jeu de Tuiles (spritesheet des textures) :
+donner un nom
+pointer sur le fichier
+indiquer la taille des tuiles en pixels
+
+

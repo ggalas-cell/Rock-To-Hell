@@ -1,0 +1,9 @@
+{
+    "frame_size" : { "width" : 227, "height" : 324 },
+    "structure" : "single",
+    "animation" : {
+        "walk" :  { "frame" : 4, "loop" : true, "frameTime" : 0.05 },
+        "attack" :  { "frame" : 3, "loop" : false, "frameTime" : 0.05 },
+        "death" :  { "frame" : 4, "loop" : false, "frameTime" : 0.05 }
+    } 
+}

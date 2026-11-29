@@ -1,0 +1,2 @@
+SolutionGenerator.exe -bp -make 57F018D4-5B1E-4D91-31AE-5CA378D12454
+PAUSE

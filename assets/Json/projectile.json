@@ -1,0 +1,7 @@
+{
+    "frame_size" : { "width" : 512, "height" : 308 },
+    "structure" : "single",
+    "animation" : {
+		"fireBall" :  { "frame" : 3, "loop" : false, "frameTime" : 0.05 }
+    } 
+}

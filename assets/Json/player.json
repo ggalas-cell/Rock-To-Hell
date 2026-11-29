@@ -1,0 +1,20 @@
+{
+    "frame_size" : { "width" : 315, "height" : 258 },
+    "structure" : "single",
+    "animation" : {
+		"heal" :  { "frame" : 51, "loop" : false, "frameTime" : 0.05 },
+        "idle" :  { "frame" : 30, "loop" : true, "frameTime" : 0.05 },
+        "walk" :  { "frame" : 20, "loop" : true, "frameTime" : 0.05 },
+        "run" :  { "frame" : 15, "loop" : true, "frameTime" : 0.05 },
+        "downAir" :  { "frame" : 13, "loop" : false, "frameTime" : 0.05 },
+        "airAttack" :  { "frame" : 9, "loop" : false, "frameTime" : 0.05 },
+        "attack" :  { "frame" : 9, "loop" : false, "frameTime" : 0.05 },
+        "jump" :  { "frame" : 7, "loop" : false, "frameTime" : 0.05 },
+        "fall" :  { "frame" : 1, "loop" : true, "frameTime" : 0.05 },
+        "onWall" :  { "frame" : 1, "loop" : true, "frameTime" : 0.05 },
+        "wallJump" :  { "frame" : 1, "loop" : true, "frameTime" : 0.05 },
+        "takingDamage" :  { "frame" : 1, "loop" : false, "frameTime" : 0.05 },
+        "doubleJump" :  { "frame" : 15, "loop" : false, "frameTime" : 0.05 },
+        "specialAttack" :  { "frame" : 29, "loop" : false, "frameTime" : 0.05 }
+    } 
+}
